@@ -145,7 +145,6 @@ button { font: inherit; }
 .review-person strong, .review-person small { display: block; }
 .review-person strong { font-size: 11px; }
 .review-person small { margin-top: 3px; color: #416a7e; font-size: 10px; }
-.illustrative-label { position: absolute; top: 22px; right: 18px; color: #416a7e; font-family: 'Geist Mono', monospace; font-size: 8px; letter-spacing: .07em; }
 .contact-band { background: #e5f4f6; }
 .contact-inner { min-height: 196px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .contact-inner h2 { font-size: clamp(29px, 3vw, 38px); }
